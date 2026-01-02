@@ -87,9 +87,5 @@ Le dataset contient 32 561 observations et 15 variables :
 
 ---
 
-## 7️⃣ Instructions pour exécuter le projet
 
-1. Cloner le repository :  
-```bash
-git clone <URL_DU_REPO>
 
